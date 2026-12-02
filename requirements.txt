@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+requests>=2.31
+
+# 可选：可视化演示用（不跑 app 可不装）
+streamlit>=1.32
+
+# 可选：出报告图用
+matplotlib>=3.7

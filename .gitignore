@@ -1,0 +1,11 @@
+# 密钥：绝对不要提交到 GitHub
+.env
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OULAD 数据太大，不提交；按 data/README.md 自行下载
+data/*.csv
